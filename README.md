@@ -1,1 +1,3 @@
-Portfolio site made with Next.js
+# rohanshah.dev
+
+Plain HTML/CSS/JS, no build step. Pushing to `main` deploys via GitHub Actions.

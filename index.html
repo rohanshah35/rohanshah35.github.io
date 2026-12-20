@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohan Shah</title>
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohan Shah">
+<meta property="og:url" content="https://rohanshah.dev/">
+<meta property="og:image" content="https://rohanshah.dev/assets/headshot.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rohan Shah">
+<meta name="twitter:image" content="https://rohanshah.dev/assets/headshot.jpg">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/script.js" defer></script>
+</head>
+<body>
+
+<main>
+<div class="wrap">
+
+<header class="hero">
+<div class="who">
+<h1>Rohan Shah</h1>
+<p class="loc">🌎 San Francisco, California</p>
+</div>
+
+<div class="gallery">
+<div class="scroller" role="group" aria-label="Photos of Rohan" tabindex="0">
+<img src="/assets/headshot.jpg" width="800" height="1021" alt="Rohan smiling outdoors at the beach" draggable="false" fetchpriority="high" decoding="async" style="object-position:50% 25%">
+<img src="/assets/dog.jpg" width="800" height="1067" alt="Rohan's fluffy white dog looking at the camera" draggable="false" loading="lazy" decoding="async" style="object-position:50% 40%">
+<img src="/assets/landscape.jpg" width="1546" height="800" alt="Rohan standing on a yellow concrete wall above a green valley" draggable="false" loading="lazy" decoding="async" style="object-position:36% 50%">
+</div>
+<div class="tabs" role="group" aria-label="Choose photo">
+<button type="button" class="tab" aria-current="true" aria-label="Show photo: Me">Me</button><span class="dot" aria-hidden="true">·</span><button type="button" class="tab" aria-current="false" aria-label="Show photo: Zeus">Zeus</button><span class="dot" aria-hidden="true">·</span><button type="button" class="tab" aria-current="false" aria-label="Show photo: Iceland">Iceland</button>
+</div>
+</div>
+</header>
+
+<div class="about">
+<p>Building my first PC with my dad at 11 got me hooked on technology. I've since fallen for the little details that make complex systems tick, and these days I'm drawn to how far software can scale and the impact it has on people.</p>
+<p>I love the gym, being in nature, bouldering, and recently I've been playing a lot of golf. Above all, traveling the world.</p>
+</div>
+
+<section>
+<h2>Experience</h2>
+
+<details class="item">
+<summary>
+<img class="logo contain" src="/assets/logo-google.png" width="36" height="36" alt="Google logo">
+<span class="head"><span class="title">Google, Software Engineer</span><span class="meta"><span class="team">Google Analytics Infra</span><span class="sep"> · </span><span class="dates"><i>Aug 2026 –</i> <span class="pill">Present</span></span></span></span>
+<span class="pm" aria-hidden="true"></span>
+</summary>
+<div class="more">Working on scalable, worldwide infrastructure that processes trillions of datapoints per day. Expanding the Google Analytics footprint by turning incoming data into insights that power cross-Google initiatives and customers.</div>
+</details>
+
+<details class="item">
+<summary>
+<img class="logo" src="/assets/logo-aws.png" width="36" height="36" alt="AWS logo">
+<span class="head"><span class="title">AWS, Software Development Engineer Intern</span><span class="meta"><span class="team">AWS Clean Rooms ML</span><span class="sep"> · </span><span class="dates"><i>Summer 2026</i></span></span></span>
+<span class="pm" aria-hidden="true"></span>
+</summary>
+<div class="more"><ul>
+<li>Building an LLM-powered rule generation system for cross-table entity resolution in AWS Clean Rooms ML, matching records across multi-party customer datasets while preserving privacy.</li>
+<li>Designing an agentic workflow on AWS Bedrock that maps columns across tables, picks matching strategies (exact, fuzzy, cosine), generates deterministic rules, and tests their robustness.</li>
+<li>Embedding entity resolution into protected query workflows so records are matched dynamically at query time, replacing manual rule configuration and cutting customer engineering effort and cost.</li>
+</ul></div>
+</details>
+
+<details class="item">
+<summary>
+<img class="logo" src="/assets/logo-visa.png" width="36" height="36" alt="Visa logo">
+<span class="head"><span class="title">Visa, Software Engineer Intern</span><span class="meta"><span class="team">Value Added Services GenAI</span><span class="sep"> · </span><span class="dates"><i>Summer 2025</i></span></span></span>
+<span class="pm" aria-hidden="true"></span>
+</summary>
+<div class="more"><ul>
+<li>Built an agentic cybersecurity reporting platform (LangGraph, OpenAI Agents) that turns natural-language queries into security reports and dynamic graph visualizations, cutting report time from weeks of developer effort to minutes.</li>
+<li>Gave leadership instant access to tailored security metrics and visualizations for faster, data-driven decisions.</li>
+<li>Created two MCP servers for AI agents: one for MongoDB access and one for dynamic graph generation.</li>
+<li>Built an AI Semantic Cache library (cosine similarity, autocomplete) that cut query response time by 3x+ and lowered LLM token usage. Inner-sourced it, and it was adopted across multiple teams and production projects at Visa.</li>
+</ul></div>
+</details>
+</section>
+
+<section>
+<h2>Education</h2>
+
+<details class="item">
+<summary>
+<img class="logo" src="/assets/logo-purdue.png" width="36" height="36" alt="Purdue University logo">
+<span class="head"><span class="title">Purdue University, B.S. Computer Science</span><span class="meta"><i>2023 – 2026</i></span></span>
+<span class="pm" aria-hidden="true"></span>
+</summary>
+<div class="more">
+<div class="label">Relevant Coursework</div>
+<ul>
+<li>Data Structures and Algorithms · <i>CS 25100</i></li>
+<li>Machine Learning · <i>CS 37300</i></li>
+<li>Artificial Intelligence · <i>CS 47100</i></li>
+<li>Computer Architecture · <i>CS 25000</i></li>
+<li>Systems Programming · <i>CS 25200</i></li>
+<li>Object-Oriented Programming · <i>CS 18000</i></li>
+<li>Analysis of Algorithms · <i>CS 38100</i></li>
+</ul>
+</div>
+</details>
+</section>
+
+<section>
+<h2>Projects</h2>
+
+<details class="item project">
+<summary>
+<span class="head"><a class="title" href="https://devpost.com/software/danny-ai">Danny.ai</a><span class="meta"><span class="team">Winner @ Catapult Hacks, Purdue's Largest AI x Startup Hackathon</span></span></span>
+<span class="pm" aria-hidden="true"></span>
+</summary>
+<div class="more">
+<div class="stack"><i>FastAPI, LangChain, OpenAI API, React</i></div>
+<div>Won second overall and first place for Best Startup Idea at Purdue's biggest AI hackathon. Danny.ai is an AI-powered agent embedded within a comprehensive dashboard, designed to optimize your construction or remodeling journey. It effortlessly tracks budgets and timelines, answers general and specific project queries through a context-aware chatbot, generates visual previews of interior designs, and even automates sourcing by making phone calls to suppliers on your behalf.</div>
+<a href="https://devpost.com/software/danny-ai">View on Devpost</a>
+</div>
+</details>
+</section>
+
+<section class="contact">
+<h2>Contact</h2>
+<div class="links">
+<a href="mailto:rohanshahsf@gmail.com">Email</a>
+<a href="https://www.linkedin.com/in/rohanshah2/">LinkedIn</a>
+<a href="https://github.com/rohanshah35">GitHub</a>
+</div>
+</section>
+
+</div>
+</main>
+
+<footer>
+<div class="foot">Feel free to reach out 🤙</div>
+</footer>
+
+</body>
+</html>
